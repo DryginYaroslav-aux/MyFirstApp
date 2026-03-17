@@ -1,0 +1,5 @@
+<resources>
+    <string name="main_text">Мое первое приложение</string>
+    <string name="student_info">Студент: Дрыгин\3.2ИСИП-2</string>
+    <string name="app_name">pr_dr</string>
+</resources>
