@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyFirstApp</string>
+    <string name="main_text" translatable="false">MyFirstApp</string>
+    <string name="student_info" translatable="false">Student: 3.2ISIP-2</string>
+</resources>
