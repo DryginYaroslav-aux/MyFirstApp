@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">MyFirstApp</string>
+    <string name="main_text" translatable="false">MyFirstApp</string>
+    <string name="student_info" translatable="false">Student: 3.2ISIP-2</string>
+    <string name="avatar_description">Authors avatar</string>
+    <string name="menu_description">Menu</string>
+    <string name="like_description">Favorite</string>
+    <string name="share_description">Share</string>
+    <string name="views_description">visibility</string>
+    <string name="edit_post">Edit</string>
+    <string name="remove_post">Delete</string>
+    <string name="post_hint">What’s new with you?</string>
+    <string name="save_post">To publish</string>
+    <string name="cancel_edit_hint">Editing...</string>
+    <string name="cancel_edit">Cancel</string>
+    <string name="add_post">Add Post</string>
+    <string name="edit_post_title">New post</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit_post_edit_title">Edit post</string>
+    <string name="error_empty_content">Error empty content</string>
+    <string name="play_video">Play video</string>
+    <string name="open_external">Open external</string>
+    <string name="error_no_video_app">Error no video app</string>
+    <string name="error_cannot_open_video">Error cannot open video</string>
+    <string name="share_post_via">share post via</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
