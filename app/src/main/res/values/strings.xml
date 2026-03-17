@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MyFirstApp</string>
+    <string name="main_text" translatable="false">MyFirstApp</string>
+    <string name="student_info" translatable="false">Student: 3.2ISIP-2</string>
+    <string name="avatar_description">Authors avatar</string>
+    <string name="menu_description">Menu</string>
+    <string name="like_description">Favorite</string>
+    <string name="share_description">Share</string>
+    <string name="views_description">visibility</string>
+
+</resources>
